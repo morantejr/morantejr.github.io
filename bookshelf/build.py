@@ -239,7 +239,7 @@ def build():
   <div class="mono foot"><span><a href="../">&#8592; Back to the portfolio</a></span>
     <span>morantejoseph1@gmail.com</span></div>
 </section>"""
-    total += shell(HERE / "index.html", 1, f"{d['title']} - Joseph Morante",
+    total += shell(HERE / "index.html", 1, f"{d['title']} - Joseph M. Morante Jr.",
                    d["meta_description"], d["canonical"], body)
 
     # ---- one page per book ----------------------------------------------
@@ -289,7 +289,7 @@ def build():
     <span>morantejoseph1@gmail.com</span></div>
 </section>"""
         total += shell(HERE / b["id"] / "index.html", 2,
-                       f"{b['title']} - The Bookshelf - Joseph Morante",
+                       f"{b['title']} - The Bookshelf - Joseph M. Morante Jr.",
                        (b.get("preview") or b["title"])[:180],
                        f"{d['canonical']}{b['id']}/", body)
 

@@ -504,7 +504,7 @@ def nav(depth, current):
         return ' aria-current="page"' if current == key else ""
     return f"""<header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="{up}"><span class="brand-name">Joseph Morante</span><span class="mono brand-tag">Measurement &amp; AI</span></a>
+    <a class="brand" href="{up}"><span class="brand-name">Joseph M. Morante Jr.</span><span class="mono brand-tag">Measurement &amp; AI</span></a>
     <nav class="nav-links" aria-label="Primary">
       <a href="{up}#work">Work</a>
       <a href="{up}#research">Research</a>
@@ -663,7 +663,7 @@ def build_curriculum_page(d: Data, cur):
 {back(depth)}"""
     n = len(d.courses_for(cur["id"]))
     return page(HERE / "curriculum" / slug / "index.html", depth,
-                f"{cur['name']} curriculum - AI Engineering - Joseph Morante",
+                f"{cur['name']} curriculum - AI Engineering - Joseph M. Morante Jr.",
                 f"The CU Boulder {cur['name']} curriculum ({n} one-credit courses), studied independently through Coursera's open non-credit versions.",
                 f"{base}curriculum/{slug}/", body)
 
@@ -734,7 +734,7 @@ def build_sequence_page(d: Data, cur):
 </section>
 {back(depth)}"""
     return page(HERE / "curriculum" / cur["id"] / "index.html", depth,
-                f"{cur['name']} - Joseph Morante",
+                f"{cur['name']} - Joseph M. Morante Jr.",
                 e(cur["description"])[:180],
                 f"{base}curriculum/{cur['id']}/", body)
 
@@ -796,7 +796,7 @@ def build_adtech_page(d: Data):
 </section>
 {back(depth)}"""
     return page(HERE / "curriculum" / "adtech" / "index.html", depth,
-                "AdTech Measurement Science & AI Engineering - Joseph Morante",
+                "AdTech Measurement Science & AI Engineering - Joseph M. Morante Jr.",
                 "An independent pathway in causal inference, optimization and production machine learning, applied to advertising measurement.",
                 f"{base}curriculum/adtech/", body)
 
@@ -842,7 +842,7 @@ def build_from_scratch_page(d: Data):
 </section>
 {back(depth)}"""
     return page(HERE / "curriculum" / "from-scratch" / "index.html", depth,
-                "AI Engineering from Scratch - Joseph Morante",
+                "AI Engineering from Scratch - Joseph M. Morante Jr.",
                 "Progress through the AI Engineering from Scratch curriculum: 20 phases tracked with implementations, tests and limitations.",
                 f"{base}curriculum/from-scratch/", body)
 
@@ -881,7 +881,7 @@ def build_competencies_page(d: Data):
 </section>
 {back(depth)}"""
     return page(HERE / "competencies" / "index.html", depth,
-                "Skills & competencies - AI Engineering - Joseph Morante",
+                "Skills & competencies - AI Engineering - Joseph M. Morante Jr.",
                 "AI engineering competencies, each separating studied material from capability backed by a working artifact.",
                 f"{base}competencies/", body)
 
@@ -930,7 +930,7 @@ def build_evidence_page(d: Data):
 </section>
 {back(depth)}"""
     return page(HERE / "engineering-evidence" / "index.html", depth,
-                "Engineering evidence - AI Engineering - Joseph Morante",
+                "Engineering evidence - AI Engineering - Joseph M. Morante Jr.",
                 "Engineering artifacts with architecture, testing methodology, measured results and stated limitations.",
                 f"{base}engineering-evidence/", body)
 
@@ -969,7 +969,7 @@ def build_notes_page(d: Data):
 </section>
 {back(depth)}"""
     return page(HERE / "technical-notes" / "index.html", depth,
-                "Technical notes - AI Engineering - Joseph Morante",
+                "Technical notes - AI Engineering - Joseph M. Morante Jr.",
                 "Short engineering write-ups: the mechanism, the implementation, the failures and the tradeoffs.",
                 f"{base}technical-notes/", body)
 
@@ -1103,7 +1103,7 @@ def build_signal_page(d: Data):
 </section>
 {back(depth)}"""
     return page(HERE / "building-signal" / "index.html", depth,
-                "Building SIGNAL - Joseph Morante",
+                "Building SIGNAL - Joseph M. Morante Jr.",
                 "Build-in-public log for SIGNAL: roadmap, evidence-backed milestones, monthly engineering notes and the business hypotheses behind it.",
                 f"{base}building-signal/", body)
 
@@ -1439,7 +1439,7 @@ def build_scenesearch_page(d: Data):
 </section>
 {back(depth)}"""
     return page(HERE / "scenesearch" / "index.html", depth,
-                f"SceneSearch - {p['subtitle']} - Joseph Morante",
+                f"SceneSearch - {p['subtitle']} - Joseph M. Morante Jr.",
                 e(p["short_description"]),
                 f"{base}scenesearch/", body)
 
@@ -1585,7 +1585,7 @@ def build_hub(d: Data):
   <div class="mono foot"><span><a href="../">&#8592; Back to the portfolio</a></span><span>morantejoseph1@gmail.com</span></div>
 </section>"""
     return page(HERE / "index.html", depth,
-                "AI Engineering - Joseph Morante",
+                "AI Engineering - Joseph M. Morante Jr.",
                 e(d.page["meta_description"]), base, body)
 
 

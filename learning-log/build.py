@@ -347,7 +347,7 @@ def entry_page(d, en, prev_en, draft_preview=False):
 
     out = (PREVIEW / en["id"] / "index.html") if draft_preview else (HERE / en["id"] / "index.html")
     canonical = f"https://morantejr.github.io/learning-log/{en['id']}/"
-    return shell(out, depth, f"{en['title']} - The Learning Log - Joseph Morante",
+    return shell(out, depth, f"{en['title']} - The Learning Log - Joseph M. Morante Jr.",
                  en["summary"][:180], canonical, html_body, noindex=draft_preview)
 
 
@@ -379,7 +379,7 @@ def index_page(d, published):
 {listing}
 <section class="wrap ae-back"><p class="mono">
   <a href="../ai-engineering/">&#8592; Independent Study</a></p></section>"""
-    return shell(HERE / "index.html", 1, f"{d['title']} - Joseph Morante",
+    return shell(HERE / "index.html", 1, f"{d['title']} - Joseph M. Morante Jr.",
                  d["meta_description"], d["canonical"], body)
 
 
